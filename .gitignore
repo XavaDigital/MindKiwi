@@ -1,0 +1,15 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Build / dependency artifacts (none currently, but kept for safety)
+node_modules/
+vendor/
+
+# Local env / secrets
+*.log
+.env
